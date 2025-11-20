@@ -1,0 +1,19 @@
+<resources>
+    <string name="app_name">Gestión Usuarios y Roles</string>
+    <string name="main_title">Gestión de Usuarios y Roles</string>
+    <string name="users">Usuarios</string>
+    <string name="roles">Roles</string>
+    <string name="add_user">Agregar Usuario</string>
+    <string name="add_role">Agregar Rol</string>
+    <string name="name">Nombre</string>
+    <string name="email">Email</string>
+    <string name="phone">Teléfono</string>
+    <string name="select_role">Seleccionar Rol</string>
+    <string name="save">Guardar</string>
+    <string name="no_users_available">No hay usuarios disponibles</string>
+    <string name="no_roles_available">No hay roles disponibles</string>
+    <string name="connection_online">● Online</string>
+    <string name="connection_offline">● Offline</string>
+    <string name="connection_restored">Conexión restaurada. Sincronizando datos...</string>
+    <string name="connection_lost">Sin conexión. Usando datos locales.</string>
+</resources>
